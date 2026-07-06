@@ -1,0 +1,210 @@
+# 🦙 Llama 3 AI Chatbot using Streamlit & Ollama
+
+An interactive AI chatbot built with **Python**, **Streamlit**, and **Ollama** that allows users to chat with the **Llama 3** Large Language Model directly from a clean web interface.
+
+---
+
+## 🚀 Features
+
+* 💬 Interactive chatbot interface
+* 🦙 Powered by Llama 3 through Ollama
+* ⚡ Fast local AI inference
+* 🎨 Simple and responsive Streamlit UI
+* 🔒 Runs completely on your local machine
+* 🖥️ Easy to customize and extend
+
+---
+
+## 🛠️ Technologies Used
+
+* Python 3.x
+* Streamlit
+* Ollama
+* Llama 3
+* LangChain Ollama
+
+---
+
+## 📁 Project Structure
+
+```
+Llama3-Chatbot/
+│
+├── app.py              # Main Streamlit application
+├── requirements.txt    # Required Python packages
+├── README.md           # Project documentation
+└── screenshots/        # Application screenshots (optional)
+```
+
+---
+
+## 📦 Installation
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/yourusername/Llama3-Chatbot.git
+cd Llama3-Chatbot
+```
+
+---
+
+### 2. Create a Virtual Environment (Optional)
+
+Windows
+
+```bash
+python -m venv venv
+venv\Scripts\activate
+```
+
+Linux / macOS
+
+```bash
+python3 -m venv venv
+source venv/bin/activate
+```
+
+---
+
+### 3. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+### 4. Install Ollama
+
+Download and install Ollama from:
+
+https://ollama.com
+
+After installation, verify it:
+
+```bash
+ollama --version
+```
+
+---
+
+### 5. Download the Llama 3 Model
+
+```bash
+ollama pull llama3
+```
+
+---
+
+### 6. Run Ollama
+
+```bash
+ollama serve
+```
+
+Leave this terminal running.
+
+---
+
+### 7. Start the Streamlit Application
+
+```bash
+streamlit run app.py
+```
+
+Your browser should automatically open:
+
+```
+http://localhost:8501
+```
+
+---
+
+## 💡 How It Works
+
+1. User enters a prompt.
+2. Streamlit sends the prompt to Ollama.
+3. Ollama runs the Llama 3 model locally.
+4. The AI generates a response.
+5. The response is displayed instantly in the web interface.
+
+---
+
+## 📸 Preview
+
+Add screenshots inside a folder named `screenshots`.
+
+Example:
+
+```
+screenshots/
+    chatbot.png
+```
+
+Then display it:
+
+```markdown
+![Chatbot Screenshot](screenshots/chatbot.png)
+```
+
+---
+
+## 🔮 Future Improvements
+
+* Conversation history
+* Dark mode
+* Streaming responses
+* File upload support
+* Voice input
+* Multiple AI model selection
+* Chat export
+* Markdown rendering
+* Chat memory
+* API integration
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome.
+
+1. Fork the repository
+2. Create a new branch
+
+```bash
+git checkout -b feature-name
+```
+
+3. Commit your changes
+
+```bash
+git commit -m "Added new feature"
+```
+
+4. Push to your branch
+
+```bash
+git push origin feature-name
+```
+
+5. Open a Pull Request
+
+---
+
+## 📜 License
+
+This project is licensed under the MIT License.
+
+---
+
+## 👨‍💻 Author
+
+**Joswin Joshy**
+
+* Computer Science Engineering Student
+* Passionate about Artificial Intelligence, Machine Learning, UI/UX, and Full-Stack Development
+
+---
+
+⭐ If you found this project helpful, consider giving it a **star** on GitHub!
